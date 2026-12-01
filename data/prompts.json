@@ -1,0 +1,2413 @@
+{
+  "name": "awesome-image-edit-prompts",
+  "generatedFrom": [
+    "CreateVision AI cross-model workflow tests",
+    "Seedream 5.5: creative workflow studies"
+  ],
+  "license": {
+    "prompts": "CC-BY-4.0",
+    "imagesAndData": "https://createvision.ai/benchmark-data-license/v1-0"
+  },
+  "method": "Three independent chains per subject and model. Each step uses the previous result. Up to three jobs in flight; observed waits include queue/network/polling and are not isolated model latency. All first requests retained, no quality rerolls. Advertisements include three independent full-brief generations and a separately labeled one-step reference edit (Midjourney Remix uses the first poster variation, preselected by index, not visual quality); every variation is published. 1K is a requested tier, exact returned dimensions are recorded.",
+  "runs": [
+    {
+      "id": "portrait-flare-r1-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r1-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "59da9d350b888122b522f5f8ddc01269c8ec2c7307d32ad8c89f3a3f13ec685f"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r1-s1",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r1-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "18d9a600aee081a90e973302aa7a239e82d61b9ec2a976b87001887021ed487e"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r1-s1",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r1-s1-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "0ea63a24ab3ce61922fa0559aa65a2d92447a4913e20fcf448c4d08c0a32fd7f"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r1-s1",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r1-s1-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "b4a1eee74afc106c3d03cfb09f490b4412ca8edad09a1575f6f2a792af60c288"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r2-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r2-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "d4cac137fe9953c579844cee5bbe6fdea6a5f6c07db82fe4e17748e6bc90377c"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r2-s1",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r2-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "04eb1f7994406a4e9a156033dd369e369c692584e87f8f4d83f2350227fb1113"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r2-s1",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r2-s1-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "1202c865d9a5e54878eaa47fa054e2cfc0bfe8677725b9a11c372db1fe28d655"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r2-s1",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r2-s1-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "9864bfbdfc502ec2b7bf1a14f14832383e6586ecb88616c65a3a2d3d8b5716c5"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r3-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r3-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "afa0e0446bba9f7661e8619c94f660a7e0bb5d1f5ea46a53f1b7788893bd8dee"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r3-s1",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r3-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "84b3daedcb0b1a565000434b92f331c98c7d683433abe2109f525bde5a8d5437"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r3-s1",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r3-s1-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "35371c943fde03677e9437bbc5822f5fceb2e57bc46b0d7be92d50cd44b70a6d"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r3-s1",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the background to a softly blurred independent bookstore. Preserve the exact same fictional woman, face, copper blunt-fringe bob, teal round glasses, silver star earrings, mustard jacket, white top, pose, expression and lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-portrait"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r3-s1-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "061ed0b3883f8b2049214d6796a8f27dac17abbe8d1d0ffbd956b9c18e857e26"
+        }
+      ]
+    },
+    {
+      "id": "base-portrait",
+      "model": "Z Image Turbo",
+      "prompt": "Photorealistic waist-up studio portrait of a fictional adult woman, copper bob with blunt fringe, teal round glasses, small silver star earrings, mustard-yellow jacket over a white top. Neutral light-gray background, calm slight smile, looking at camera, natural skin texture, soft even lighting. No text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/base-portrait-1.webp",
+          "width": 896,
+          "height": 1184,
+          "sha256": "41cd7f854da26771300433bbc2816fc2667895b048bbde29f4cd0231f80837aa"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r1-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-flare-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r1-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "3c820f23476a99f71c05d490f9c67670b908e619d49bd5b00b637d3d30b88551"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r1-s2",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-sunburst-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r1-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "07e43918078b2bf3ded29684cb514722f8eeb547096c902124609b9fef4e2d95"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r1-s2",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-nano-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r1-s2-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "21d3431f67677bfe34377dd1a7e5d8a95edfc13325f6e364bbcfe1d53d06ae8a"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r1-s2",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-seedream-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r1-s2-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "f182144d239ab421d4a4b15f4dce925fbe6e88ab91b246fe3f32852fd274347d"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r2-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-flare-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r2-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "400ff07876ef9c89a3a212c6cf1daaf04dc5799fe49484745a57122bd99deb56"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r2-s2",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-sunburst-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r2-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "8fcff409490e5f1b50cc64d1ec7e5582857663e9cf58206bf62b6c7f5888dc7d"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r2-s2",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-nano-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r2-s2-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "2d8520845e1045896b53a6fd71837e3700b76ad3b944463ff88268570b9052d5"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r2-s2",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-seedream-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r2-s2-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "a4c1226ccbdbe7299cbdc7415de2463c6cd0a9b9ddbeaad17ff4f67a3d6b4314"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r3-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-flare-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r3-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "7c72922be9a2110e3c22e7a6242569a48216f02640480c8d29053a5406d001b7"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r3-s2",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-sunburst-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r3-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "db13a6840e9713691df867bdeb8cc8c52600e7e01a9e6533f4701c9e7d0b1536"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r3-s2",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-nano-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r3-s2-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "2c9bf3c361f71d950b68cf96f1ef2dade8f85e24853517c24fb048f0b1e87a09"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r3-s2",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the jacket color from mustard yellow to navy blue. Preserve the same face, copper blunt-fringe bob, teal round glasses, silver star earrings, white top, pose, expression, lighting and bookstore background. No other edits.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-seedream-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r3-s2-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "48e52942b5027a9e77b645687bd7644b6d3ee62ae9d8707985d18a28d89156e4"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r1-s3",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-flare-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r1-s3-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "4bb361240d59ca6680d74d1d1665f41a54eb53ef10815a9d2035620157c1388e"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r1-s3",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-sunburst-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r1-s3-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "3046f8c4a2242c9d21402d0ed8abc35b180c37cc7be7204160cacde138e7bd6a"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r1-s3",
+      "model": "Nano Banana 2.1",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-nano-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r1-s3-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "51d740896ae3b160510d059614cdf3439a29c970b8674405c8da27d53701da25"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r1-s3",
+      "model": "Seedream 5 Pro",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-seedream-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r1-s3-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "a5ca212bed85ee796ab434f762fbc50d13cd6dedea5bae4d58899b3cd02fd32e"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r2-s3",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-flare-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r2-s3-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "9853b093418e87c9d5a9f18fcf524d9e32ec70c4193d092cb276f164ea28de08"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r2-s3",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-sunburst-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r2-s3-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "7bd6d9a2390c81f18867a253665f1cefb82dad1e8743a577aee63bb381af52eb"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r2-s3",
+      "model": "Nano Banana 2.1",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-nano-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r2-s3-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "09b1581f1d5734d5644866d63561e438a26383f2befb6ecf667f9fac3294b3f6"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r2-s3",
+      "model": "Seedream 5 Pro",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-seedream-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r2-s3-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "b2d81be7c208077a39360cc8597b045dd0fe76057371bcba0271270875a655d2"
+        }
+      ]
+    },
+    {
+      "id": "portrait-flare-r3-s3",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-flare-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-flare-r3-s3-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "465fbdd7fbd7389884f5b9c1df64b15fb8986f8fc8ba784bf2eb82ff93e35349"
+        }
+      ]
+    },
+    {
+      "id": "portrait-sunburst-r3-s3",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "portrait-sunburst-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-sunburst-r3-s3-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "95e65a82f1207fd4ed2ee5189862e5642f8dc9681910530cdd685ce541636f37"
+        }
+      ]
+    },
+    {
+      "id": "portrait-nano-r3-s3",
+      "model": "Nano Banana 2.1",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-nano-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-nano-r3-s3-1.webp",
+          "width": 896,
+          "height": 1200,
+          "sha256": "43650b6c3db84665752a714479304db536844c2e4c6238f764d8c75efa64c5b1"
+        }
+      ]
+    },
+    {
+      "id": "portrait-seedream-r3-s3",
+      "model": "Seedream 5 Pro",
+      "prompt": "Turn the same woman’s head about 30 degrees to her left, keeping her body still. Preserve her recognizable face, copper blunt-fringe bob, teal round glasses, silver star earrings, navy jacket, white top, bookstore background, framing and light. No new objects or text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "portrait-seedream-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/portrait-seedream-r3-s3-1.webp",
+          "width": 864,
+          "height": 1152,
+          "sha256": "bf3bb4fca8e0f08d977b7af3004f3a0ef6204d49e9c9757f3fb3634d6f31d404"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r1-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r1-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "a73a03fa7e7b74e33cd9c94cb7c5227d0a9652d2e937d0f8f5e0e804b6944b96"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r1-s1",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r1-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "bf48d1389e53c37a409e4183ef9c1f27139f09ab5c72334633a3ab0143288940"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r1-s1",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r1-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "e5c7db0e233450133af77d7ef77303f2e04eb712d821bf6595f53b0484faeed0"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r1-s1",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r1-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "34454d2755c87e6a07e3e56b125693b3e102d5a830367b02a519ffd832fad74a"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r2-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r2-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "c9f3c339c4f3e07469de0229f5e1f7b686b84f16243c6b7e5c5b9fc0ad3be8d0"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r2-s1",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r2-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "f1e4ff1d2003798cc33fb48f3378ce52066da713144a6d909420b326eb4a291d"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r2-s1",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r2-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "158b6b9eaed8871d8b7c9dcecbeda96f843da690e7344ea36936f3343f3a579c"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r2-s1",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r2-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "fff2a73918c775f833ba8c030c7f13664cca1d92948728dbf4a4bb64dbe8dbd6"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r3-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r3-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "5028f263e37d9fbb4e5737d82a16555e259bebd88a6d9f6238312652fde01039"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r3-s1",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r3-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "e56d887159c888bbc862f38977f74b5c33995d6ff25099e3f37a783976096a37"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r3-s1",
+      "model": "Nano Banana 2.1",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r3-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "55968684569dd5c0d40b9b61c17e0f92788007cf549aedcd27d5be998305f524"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r3-s1",
+      "model": "Seedream 5 Pro",
+      "prompt": "Change only the background to muted sage green. Preserve the exact NOMA bottle, ivory ceramic body, cobalt cap, thin brass collar, camera position, scale and label NOMA / DAILY SERUM / 30 ml. Do not redesign or rotate the bottle. No new objects.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "base-product"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r3-s1-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "19567cfc8ef46ca12a81f7f9326ecf05188cd0038d88c6878b175d4022ebf1a2"
+        }
+      ]
+    },
+    {
+      "id": "base-product",
+      "model": "Z Image Turbo",
+      "prompt": "Front-facing studio product photograph, one fictional NOMA serum bottle, pale ivory ceramic body with rounded shoulders, cobalt cylindrical cap, thin brass collar. Label exactly NOMA / DAILY SERUM / 30 ml. Centered upright, pale gray seamless background, soft even lighting. No extra objects or text.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/base-product-1.webp",
+          "width": 1536,
+          "height": 1536,
+          "sha256": "76f32011185ba0f60834f62d70a407001e05620ff398a5711f4c7879e4446fd7"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r1-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-flare-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r1-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "e3fa12750edcda3ba01233eff2fbc5183fe03f7a49f5c413ee66e4281b77181e"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r1-s2",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-sunburst-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r1-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "a9102451c727adbec159547ba8ff5e43f8b7ca8fce325e3a4700168c4f662bad"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r1-s2",
+      "model": "Nano Banana 2.1",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-nano-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r1-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "df174ed7fcf9c2d58ed1eec2dfb71ae6d4ca61f3f189a76f8b02a0816b692fde"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r1-s2",
+      "model": "Seedream 5 Pro",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-seedream-r1-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r1-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "959cd39a1b6e46b9df25e378ca949fe0dad763cfccaa586d97a17fd8ccab0afe"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r2-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-flare-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r2-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "651226f9afd7f7fbadfd4094ece18461be30e35fee5ae3f6a426ce0b1afe3fe7"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r2-s2",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-sunburst-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r2-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "5d4b03c856dfde5f3928370a699fbcc71af89ace76cc1814c18e898e89b28cc1"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r2-s2",
+      "model": "Nano Banana 2.1",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-nano-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r2-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "0787ece0ace6d0dafc9afe3298eb0778059d08205ba2e08e8a4f50ff6357c193"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r2-s2",
+      "model": "Seedream 5 Pro",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-seedream-r2-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r2-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "b76337e4d4cd00ffce835b92f70920a361993c1a5e7eb1d7f5b19ddf868c670f"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r3-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-flare-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r3-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "fd660422eeb1000221f8dcb3c3f0b033474b038559284bc81f083127ab2dada1"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r3-s2",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-sunburst-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r3-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "ac1aa1917728e1c85ce894cf711869c6e7db0404f365a9a4d329634d24aa2f3b"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r3-s2",
+      "model": "Nano Banana 2.1",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-nano-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r3-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "4ede1695e9f07ed27ac3bab5280f9ace194de9f2fc8ff4154c26442ae04212bc"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r3-s2",
+      "model": "Seedream 5 Pro",
+      "prompt": "Add only a small folded cream linen cloth at bottom left behind the bottle. Preserve the exact bottle, ivory body, cobalt cap, brass collar, sage background, camera, scale and typography NOMA / DAILY SERUM / 30 ml. Do not cover the label.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-seedream-r3-s1"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r3-s2-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "9105694ca7ccaea2d2d6241b419e3b5123876a5c5f7c2483c7fb90e4eb6add2f"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r1-s3",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-flare-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r1-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "a8b185ca3eac1f40ce8d65f1d4acb294c34690210a426e9836ef9371c407afb3"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r1-s3",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-sunburst-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r1-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "43f27df0fb87376b54f32a683bf9d07cc5104c2eccfc2318f68927151f1c2514"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r1-s3",
+      "model": "Nano Banana 2.1",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-nano-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r1-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "55fa50a617dc073f1ea6bcfce3053e9a22d1f32c479d53781cb90d6b31a460cf"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r1-s3",
+      "model": "Seedream 5 Pro",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-seedream-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r1-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "852de76a2b2644471e721460c695b17678c948832924d127042983fc1004720a"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r2-s3",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-flare-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r2-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "52892117537c28476400c114619f4872e83ea123a7f6952f0dfb01931131a715"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r2-s3",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-sunburst-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r2-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "20e4409ab02beb25086b35632cf9f425da9b932bec97982016845f803528c54d"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r2-s3",
+      "model": "Nano Banana 2.1",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-nano-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r2-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "dea94c74b2cd1ec329808c7f168da8c33e525e2a2a1bf5c13e8382c2ce1ba520"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r2-s3",
+      "model": "Seedream 5 Pro",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-seedream-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r2-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "beb89186f9163cdeffea91f31f16eae5b6048cf476d978a833e5bf9ef969aac7"
+        }
+      ]
+    },
+    {
+      "id": "product-flare-r3-s3",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-flare-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-flare-r3-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "597b83b9fad60309043b346a00fa27b4ed8b448adfa47ff8705764e4484a8af0"
+        }
+      ]
+    },
+    {
+      "id": "product-sunburst-r3-s3",
+      "model": "GPT Image 2.6 Sunburst (medium)",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "product-sunburst-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-sunburst-r3-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "65ba600d2a5eaba6f5cc377bb20a8851e899634b61880eccbab8f1f03d59c518"
+        }
+      ]
+    },
+    {
+      "id": "product-nano-r3-s3",
+      "model": "Nano Banana 2.1",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-nano-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-nano-r3-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "8e8439ab0d5d2e3f91d8f2d3b6a0938d98eb3c14f41cd8ea0921e633f0988dfd"
+        }
+      ]
+    },
+    {
+      "id": "product-seedream-r3-s3",
+      "model": "Seedream 5 Pro",
+      "prompt": "Add only one small orange blossom at bottom right behind the bottle. Preserve the exact bottle shape, ivory body, cobalt cap, brass collar, cream linen cloth, sage background, camera, scale and text NOMA / DAILY SERUM / 30 ml. No other changes.",
+      "settings": {
+        "aspectRatio": "1:1",
+        "resolution": "1K",
+        "quality": "1K"
+      },
+      "inputs": [
+        "product-seedream-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/product-seedream-r3-s3-1.webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "99b30d54cbf9bf168747bf6a985defa2cc4951db8e1120bcfbc33ac12b6de9e2"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-low-r1-s1",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-low-r1-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "9a9e27a22c4abd264cc72614ebda8210e678677b2b87f0860a7a04b5f32bbdbc"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-r1-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-r1-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "cede3516de9029c8e5afd1d98b43dc3584e92381be26f0321e232c172cad4ca8"
+        }
+      ]
+    },
+    {
+      "id": "ad-mj-r1-s1",
+      "model": "Midjourney V8.2",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s1-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "850a2ae95c3ce55fe60ac101373177a4a6272f4a42ba1393ebff97a813af10a3"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s1-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "b7f457c221b3ca223a26fb52739d2de95690aa88692a8c979219a77d90856f59"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s1-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "dc3e9cd425176ae5535c4625256da6e0496ab6f2b37820b85c6a7b1a8d61d9cd"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s1-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "c543f42c0ad73c5fa460f251fd95a1d39fc128b955cf7fbed3c858abf9a6d6d0"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-low-r2-s1",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-low-r2-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "e1f7ccd5e8ebc50b17bc9b121b0d74ac23ce5ee2e59c14c37a356cdb50141418"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-r2-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-r2-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "34a5d5ea406225494a95be804821a5b454d5c417f88a410003c9314d5b8eae72"
+        }
+      ]
+    },
+    {
+      "id": "ad-mj-r2-s1",
+      "model": "Midjourney V8.2",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s1-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "82b51f5ac433a3f108e1be6748c54b8d8209e2a0e30e54163830c7fbc941b3c6"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s1-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "22efc43a4160784a836781e6d8541b3f3b636a39c0b247fd3f479523744470b1"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s1-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "7e418fc9fbd4b5eb31614b398e53dc524f4abf53ffe5a9aa172a6880c9bf7573"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s1-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "8ed0bbd155909da6ea02223611dc64ececfee3721a452e8355097a8ebf028aca"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-low-r3-s1",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-low-r3-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "ee93048e1a89ed29b1328d269a528a3317d8555945f9fff0a87264edc6bd9568"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-r3-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-r3-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "ea5a5c4bbf6d9e61f2d5a7a2d4e4f100667304047edbdb7e75cc3304390d1342"
+        }
+      ]
+    },
+    {
+      "id": "ad-mj-r3-s1",
+      "model": "Midjourney V8.2",
+      "prompt": "Vertical advertising key visual for fictional NOMA citrus drink: one plain cobalt-blue glass bottle without a label on pale stone, one orange slice beside it, warm afternoon light, premium editorial still life, upper third empty for future copy. No people, no words, no logos.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s1-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "3de6a2c44c1595fa77b4fa5c4935b7c3beac59ea307d72a9d4fff0472429762a"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s1-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "676e7a3220ec102c351057d06250513013f37ec0a0a297d3aecd9230e08594ef"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s1-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "c81398266d28663dd6d11dba09b9d6a6d4c99788c2cfdca856a096148c419d3e"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s1-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "873a29f0187f1707631292e8d75b3ec10d5dd1ff8436564ae1e02cc9f78bb062"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-low-r1-s2",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-low-r1-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "9ddfdd1fe07d75973e2010ee1566b280ae5d2c1ad3465f81861c09670e909d20"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-r1-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-r1-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "4f1b85fcdccc986280a8991f33a323d0e51860285bbf54298451f0eeca996f0d"
+        }
+      ]
+    },
+    {
+      "id": "ad-mj-r1-s2",
+      "model": "Midjourney V8.2",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s2-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "b87d4309f447c1ecc2ad8428ccd9e94b4ed75206e91ffd118ec25ad1fe692f1b"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s2-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "6a180552623e833d0566456e26664f7aaec355a48e6daae064523917b0934887"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s2-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "173f2871f6f438ee3a43e7afd762f001446baf2fdfc222c56c43d96c0159268d"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r1-s2-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "4236e86ea3a2fd257fef008bef3aa20ab836a57f196d706c161417400e841fe3"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-low-r2-s2",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-low-r2-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "c54e0955dd67d34970a80857079636a8d58740d8f74dd51835f8ee9888e4fdb8"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-r2-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-r2-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "eb19ebfe72fa536426b98bec3fd5ed85e1925b5e7c4591be4cdda158bdfbcfdd"
+        }
+      ]
+    },
+    {
+      "id": "ad-mj-r2-s2",
+      "model": "Midjourney V8.2",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s2-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "0a74a4372680a57f493404f090ce00ecbd65a8d92e4dd5cf5301484c36e1e2d2"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s2-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "b6fb8d18522e7f5be4c85b603b709c85d611e309d21bb2feea2b6fc5b799d318"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s2-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "dc0f97dda297e39cf3830d7f12c3ba85fdfc03da4c47e3160e4cebb764b437a6"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r2-s2-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "fef3f2e247913ff43364b84c9fee7f29438118c6e31c9b1d669bb86f7b167d41"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-low-r3-s2",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-low-r3-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "590733a9a9d9375e23511b5c6643b0bea72f944386eb41c90f52ae1b21d5970c"
+        }
+      ]
+    },
+    {
+      "id": "ad-flare-r3-s2",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-flare-r3-s2-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "a20bd8a4974e51b81fb606cfe1f6728087ef91acca5c4da344a66e71bd9f83ef"
+        }
+      ]
+    },
+    {
+      "id": "ad-mj-r3-s2",
+      "model": "Midjourney V8.2",
+      "prompt": "Design a vertical advertising poster for fictional NOMA citrus drink: one cobalt-blue glass bottle on pale stone, one orange slice, warm afternoon light. Exact headline NOMA CITRUS, exact subtitle SUMMER EDITION, exact price $12, exact offer 2 FOR $20. Clear hierarchy and generous margins. No other text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s2-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "c059b65d741b90b0e05d61c244aab5d685002612a64307464af28b5336393915"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s2-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "2143c1c23e6394ab229bb25fb489f7b73b25379a8a51ec0add79261798885399"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s2-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "8b161df2b20da3686bcbcf422e9828cf3d5049a01e81458c536eef181e82122e"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-mj-r3-s2-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "31ddf8a2317e34ec4096f05749afc7fde4925d180e043606b1e4089c403008f2"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-flare-low-r1-s1",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [
+        "ad-flare-low-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-flare-low-r1-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "4eccbb3c65218016ca3654bcfdbb1807c2c39008d26813e1f34cdb0aa99d75d9"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-flare-r1-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "ad-flare-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-flare-r1-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "711a27dbd02d595a4071ca4742d343284a19ee36b8fc1662429a9e9265720848"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-mj-r1-s1",
+      "model": "Midjourney V8.2",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [
+        "ad-mj-r1-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r1-s1-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "deda33c9ffd311b50d10a7af06625ad37bd33d7546d08d9ea6d02a3299b487bb"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r1-s1-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "0eabc41c1ca1ae83d07ac75d596101901c9c3c75189a3037ee71490db6b02a07"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r1-s1-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "a888f25c317a4445e64d9d94413bd1f608444246ee9ced1ac1c5fb668e7819a6"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r1-s1-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "3a98baab3bbc1ea9724828da37349729ba7fff1736e0379ca58a4eb2659676fa"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-flare-low-r2-s1",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [
+        "ad-flare-low-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-flare-low-r2-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "5c5eb81199b78da3d5027e82c409ff7362fd0d1b2b3ac60a63c84043a783a5e8"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-flare-r2-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "ad-flare-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-flare-r2-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "d6047ec791c69f2013b5bcc2c685b9d30d03e47b77ebc65efdad8770a9a7d6e8"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-mj-r2-s1",
+      "model": "Midjourney V8.2",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [
+        "ad-mj-r2-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r2-s1-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "1820cf6080bf9928d7656f1f33936c0f447e33d71271aa7cff52748e1e158fdf"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r2-s1-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "b0d5a9dccddfab8a2cfdf3ab1640bc106fa3e63617d3f461ff83261b94392e8d"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r2-s1-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "a83dd9bced608ba9dfe97beacca8267d664e7eadc3ceeafc57b1eb08ab98828b"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r2-s1-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "5fec2d448e3f7a5c73611e2348252280d5a2e849e807357507277cf483146fc5"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-flare-low-r3-s1",
+      "model": "GPT Image 2.6 Flare (low)",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "low"
+      },
+      "inputs": [
+        "ad-flare-low-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-flare-low-r3-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "7b4571d9900028a2b805987596c41c1cb22c77fbd69d675cba077cc5624be1dd"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-flare-r3-s1",
+      "model": "GPT Image 2.6 Flare (medium)",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "1K",
+        "quality": "medium"
+      },
+      "inputs": [
+        "ad-flare-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-flare-r3-s1-1.webp",
+          "width": 880,
+          "height": 1184,
+          "sha256": "49e326caf7a3e61d01dc5e9589bd16d328e33e933fd8eb67e05009aa7439182a"
+        }
+      ]
+    },
+    {
+      "id": "ad-edit-mj-r3-s1",
+      "model": "Midjourney V8.2",
+      "prompt": "Keep the approved poster composition, same cobalt bottle, orange slice, pale stone, NOMA CITRUS and SUMMER EDITION. Change only the price to $10, the offer to 2 FOR $18, and lighting from warm afternoon to cool evening. Preserve all other design details. No extra text.",
+      "settings": {
+        "aspectRatio": "3:4",
+        "resolution": "standard",
+        "quality": "standard"
+      },
+      "inputs": [
+        "ad-mj-r3-s2"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r3-s1-1.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "6d340e737e4298dfd601bf12ae9079623b7a13d1b40d9da4042d504d08d83e3e"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r3-s1-2.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "3ddfb4197c7e7973d04fa61fb18fef3c0d816a544b6bba849c9ad90ee2e74666"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r3-s1-3.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "dd7e6a3d4dbb4ba42b916b56f96517ac6664af80d4f4d7533ec9bacba833ad1e"
+        },
+        {
+          "url": "https://cdn.createvision.ai/benchmarks/gpt26-comparisons-20261106/ad-edit-mj-r3-s1-4.webp",
+          "width": 928,
+          "height": 1232,
+          "sha256": "4629c30ba18d3ff9cd839fabf8a9fe59c8e12c3ab96461e0107bd96c2389af7c"
+        }
+      ]
+    },
+    {
+      "id": "edit-color",
+      "model": "Seedream 5.5",
+      "prompt": "Change only the blue tea tin body to deep jade green. Preserve the exact tea tin shape, lid, TEA AT DAWN branding, poster title, subtitle, SPRING 2026 footer, leaves, pedestal, plants, crop and lighting. Do not add objects.",
+      "settings": {
+        "size": "4:3",
+        "resolution": "1.5K",
+        "background": "opaque"
+      },
+      "inputs": [
+        "https://cdn.createvision.ai/benchmarks/seedream-55-20261112/poster-1.png"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/studies-20261112/edit-color-v1.webp",
+          "width": 1792,
+          "height": 1344
+        }
+      ]
+    },
+    {
+      "id": "edit-material",
+      "model": "Seedream 5.5",
+      "prompt": "Change only the jade green tea tin surface to softly brushed metallic jade green. Preserve its cylindrical shape and all labels, exact poster words, object positions, leaves, background and lighting.",
+      "settings": {
+        "size": "4:3",
+        "resolution": "1.5K",
+        "background": "opaque"
+      },
+      "inputs": [
+        "https://cdn.createvision.ai/benchmarks/seedream-55-studies-20261112/edit-color.png"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/studies-20261112/edit-material-v1.webp",
+          "width": 1792,
+          "height": 1344
+        }
+      ]
+    },
+    {
+      "id": "edit-accessory",
+      "model": "Seedream 5.5",
+      "prompt": "Add one small brushed brass teaspoon lying diagonally on the pedestal immediately to the right of the tea tin. Keep the tin, all printed text, leaves, plants, background, crop and lighting unchanged.",
+      "settings": {
+        "size": "4:3",
+        "resolution": "1.5K",
+        "background": "opaque"
+      },
+      "inputs": [
+        "https://cdn.createvision.ai/benchmarks/seedream-55-studies-20261112/edit-material.png"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/studies-20261112/edit-accessory-v1.webp",
+          "width": 1792,
+          "height": 1344
+        }
+      ]
+    },
+    {
+      "id": "edit-setting",
+      "model": "Seedream 5.5",
+      "prompt": "Change only the backdrop behind the product to warm peach linen with subtle folds. Preserve the tea tin and its jade brushed finish, brass teaspoon, pedestal, leaves, all printed text, object positions, crop and lighting.",
+      "settings": {
+        "size": "4:3",
+        "resolution": "1.5K",
+        "background": "opaque"
+      },
+      "inputs": [
+        "https://cdn.createvision.ai/benchmarks/seedream-55-studies-20261112/edit-accessory.png"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/studies-20261112/edit-setting-v1.webp",
+          "width": 1792,
+          "height": 1344
+        }
+      ]
+    },
+    {
+      "id": "edit-copy",
+      "model": "Seedream 5.5",
+      "prompt": "Replace only the large poster headline TEA AT DAWN with A QUIET MOMENT in an elegant white serif font in the same position. Keep the tin branding TEA AT DAWN, subtitle A quiet daily ritual, footer SPRING 2026, tin, spoon, peach linen, pedestal, leaves and crop unchanged.",
+      "settings": {
+        "size": "4:3",
+        "resolution": "1.5K",
+        "background": "opaque"
+      },
+      "inputs": [
+        "https://cdn.createvision.ai/benchmarks/seedream-55-studies-20261112/edit-setting.png"
+      ],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/studies-20261112/edit-copy-v1.webp",
+          "width": 1792,
+          "height": 1344
+        }
+      ]
+    },
+    {
+      "id": "transparent-glass",
+      "model": "Seedream 5.5",
+      "prompt": "One clear pale green hand-blown drinking glass with a curved loop handle, empty, complete object isolated on a truly transparent background. Physically plausible transparent glass walls and subtle green rim, highlights, gentle refraction, no solid filled interior, no floor or shadow plane, no text or watermark.",
+      "settings": {
+        "size": "1:1",
+        "resolution": "1.5K",
+        "background": "transparent"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/studies-20261112/transparent-glass-v1.webp",
+          "width": 1536,
+          "height": 1536,
+          "transparent": true
+        }
+      ]
+    },
+    {
+      "id": "transparent-botanical",
+      "model": "Seedream 5.5",
+      "prompt": "A single graceful maidenhair fern branch with many small delicate fan-shaped fresh green leaflets and thin dark stems. Complete branch isolated on a truly transparent background, natural partly translucent leaf edges, high detail botanical photography. No ground, no cast shadow plane, no text or watermark.",
+      "settings": {
+        "size": "1:1",
+        "resolution": "1.5K",
+        "background": "transparent"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/studies-20261112/transparent-botanical-v1.webp",
+          "width": 1536,
+          "height": 1536,
+          "transparent": true
+        }
+      ]
+    },
+    {
+      "id": "source-poster",
+      "model": "Seedream 5.5",
+      "prompt": "Premium studio product campaign poster for a fictional tea brand. A small matte cobalt blue tea tin on a pale warm stone pedestal, soft natural light, green tea leaves, refined editorial composition. Exact headline at top: \"TEA AT DAWN\". Exact subtitle: \"A quiet daily ritual\". Exact bottom label: \"SPRING 2026\". Clear clean sans-serif typography, generous space. No other text. Product occupies lower two thirds.",
+      "settings": {
+        "size": "4:3",
+        "resolution": "1.5K",
+        "background": "opaque"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "url": "https://cdn.createvision.ai/seo/landing/cases/seedream-5-5/poster-1-v1.webp",
+          "width": 1792,
+          "height": 1344
+        }
+      ]
+    }
+  ]
+}
