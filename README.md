@@ -1,5 +1,7 @@
 # Awesome Image Edit Prompts
 
+![Awesome Image Edit Prompts: the same image-edit prompt run on GPT Image 2.6, Nano Banana 2.1 and Seedream 5 Pro, first attempts side by side](assets/social-preview.png)
+
 Copy-ready prompts for **editing images with AI**: change a background, recolor clothing, turn a head, add a prop, fix poster text. Each prompt is tested on several models with the same input. We published every first attempt.
 
 - **Same prompt, several models, side by side.** GPT Image 2.6 (Flare and Sunburst), Nano Banana 2.1, Seedream 5 Pro, Seedream 5.5 and Midjourney V8.2.
